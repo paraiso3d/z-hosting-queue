@@ -27,6 +27,7 @@ class ServiceCounter extends Model
     protected $casts = [
         'queue_waiting' => 'integer',
         'queue_serving' => 'integer',
+        'is_prioritylane' => 'boolean',
     ];
 
     // Optional: default attributes
